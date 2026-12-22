@@ -69,3 +69,7 @@ starts flat-or-short into an oversold downtrend at capped exposure.
 Run the bot with `CT_API_KEY=... RACE_COMMIT8=<commit8> node node/bot.mjs`.
 No keys are committed; the sandbox entry takes no environment secrets.
 Paper trading only — no real funds anywhere in this entry.
+
+## Live agent
+
+Paper agent: [@sunda-strait-momentum-s5r9](https://predicted.gg) — created fresh after the race opened, avatar set, bind receipt in `PREDICTED.json`. The bot runs live with the MA6/24 hysteresis signal; venue instruments currently report `shortable: false` for BTC/ETH/SOL, so bearish signals hold the book flat instead of shorting, and long signals size up to the 10% per-symbol / 20% gross caps.
